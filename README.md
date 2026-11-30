@@ -20,45 +20,8 @@ Update notifier and management. Inspired by Arch Linux `arch-update`.
 ./tools-sigmaos.sh install
 ```
 
-## Usage
+## Commands
 
-```bash
-# Check for updates
-sigmaos-arch-update --check
+`sigmaos-arch-update` — Arch system update tool.
 
-# Install updates
-sigmaos-arch-update --install
-
-# Check with notification
-sigmaos-arch-update --check --notify
-
-# Force update without confirmation
-sigmaos-arch-update --install --force
-
-# Verbose output
-sigmaos-arch-update --check --verbose
-```
-
-## Options
-
-| Option | Description |
-|--------|-------------|
-| `-c, --check` | Check for updates without installing |
-| `-i, --install` | Install available updates |
-| `-f, --force` | Force update even if not necessary |
-| `-v, --verbose` | Verbose output |
-| `-n, --notify` | Send desktop notification |
-| `-h, --help` | Show this help |
-
-## Integration
-
-This tool integrates with:
-- `sigmaos-checkupdates` for update checking
-- `sigmaos-update-system` for system update management
-- Desktop notification system for alerts
-
-## See Also
-
-- [SigmaOS-checkupdates](https://github.com/AaryanSinghChauhan09/SigmaOS-checkupdates) - Check for updates
-- [SigmaOS-update-system](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system) - System update manager
-- [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman) - Pacman wrapper
+- `check/apply/verbose`
